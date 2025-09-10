@@ -23,7 +23,6 @@ This helps keep your workspace clean and structured.
 
 ---
 
-## 📂 Project Structure
 
 ## 📂 Project Structure
 
