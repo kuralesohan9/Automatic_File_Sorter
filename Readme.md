@@ -25,14 +25,20 @@ This helps keep your workspace clean and structured.
 
 ## 📂 Project Structure
 
+## 📂 Project Structure
+
+```text
 Automatic_file_sorting/
-│── sorted_files/ # Destination folder (auto-created)
-│ ├── csv files/
-│ ├── text documents/
-│ ├── png images/
+│── sorted_files/               # Destination folder (auto-created)
+│   ├── csv files/
+│   ├── text documents/
+│   ├── png images/
 │
-│── analysis.jpeg # Example image file
-│── processes_analytics.jpg # Example image file
-│── Salary_Data.csv # Example CSV file
-│── Salary.txt # Example text file
-│── sorting_script.py # Main Python script
+│── analysis.jpeg                # Example image file
+│── processes_analytics.jpg      # Example image file
+│── Salary_Data.csv              # Example CSV file
+│── Salary.txt                   # Example text file
+│── sorting_script.py            # Main Python script
+│── README.md                    # Documentation
+
+```
